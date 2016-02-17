@@ -23,5 +23,6 @@ In the repo directory:
 
 
 To update your Heroku with new commits:
+
 1) Make your commits as usual
 2) git push heroku master
