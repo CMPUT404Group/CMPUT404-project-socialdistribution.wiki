@@ -3,6 +3,7 @@ Welcome to the CMPUT404-project-socialdistribution wiki!
 1) Clone the repo
 
 In the repo directory:
+
 2) Create a virtual environment
 + virtualenv venv
 + source venv/bin/activate
