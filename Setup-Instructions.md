@@ -21,8 +21,14 @@ In the repo directory:
 + heroku ps:scale web=1
 + heroku open
 
-
 To update your Heroku with new commits:
 
-1) Make your commits as usual
+1) Make your commits as usual   
 2) git push heroku master
+
+
+To run website locally:
++ heroku local   
+or
++ python manage.py runserver   
+    then navigate to loopback uri: http://127.0.0.1:8000
