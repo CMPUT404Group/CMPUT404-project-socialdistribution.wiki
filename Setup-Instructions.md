@@ -19,13 +19,11 @@ In the repo directory:
 + heroku create [name you select]
 + git push heroku master
 + heroku ps:scale web=1
-+ heroku open
++ heroku open   
 
-To update your Heroku with new commits:
-
+To update your Heroku with new commits:     
 1) Make your commits as usual   
 2) git push heroku master
-
 
 To run website locally:
 + heroku local   
