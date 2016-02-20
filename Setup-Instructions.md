@@ -15,7 +15,10 @@ In the repo directory:
 + python manage.py makemigrations
 + python manage.py migrate
 
-5) Heroku Stuff
+5) Heroku Stuff   
+  First make sure heroku and heroku dev tools installed
++ on personal machine can do this: wget ­O­ https://toolbelt.heroku.com/install­ubuntu.sh | sh 
++ on lab machine need do this(can't sudo apt-get): gem install ­­user­install heroku   
 + heroku create [name you select]
 + git push heroku master
 + heroku ps:scale web=1
