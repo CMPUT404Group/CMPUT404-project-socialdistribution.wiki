@@ -1,6 +1,2 @@
-For our API Documentation please see the following links
+For our API Documentation please see [this link](http://cmput404-geneva.herokuapp.com/api/)
 
-http://falonheroku.herokuapp.com/api/posts  
-http://falonheroku.herokuapp.com/api/users  
-http://falonheroku.herokuapp.com/api/images  
-http://falonheroku.herokuapp.com/api/authors  
