@@ -5,7 +5,7 @@
 - [X] As an author, posts I create can link to images.
   - Test Location:
     - CMPUT404-project-socialdistribution/api/tests.py test_get (backend)
-- [X] As a server admin, images can be hosted on my server.
+- [ ] As a server admin, images can be hosted on my server.
   - Test Location:
 - [ ] As an author, posts I create be private to me
   - Test Location:
@@ -30,10 +30,12 @@
     - [[https://youtu.be/4zgsHDWk6vE]] (frontend)
 - [X] As an author, posts I make can be in markdown (commonMark is good)
   - Test Location:
+    - https://youtu.be/xfPWn5h3gHU
 - [ ] As an author, I want a consistent identity per server
   - Test Location:
-- [ ] As a server admin, I want to host multiple authors on my server
+- [x] As a server admin, I want to host multiple authors on my server
   - Test Location:
+    - CMPUT404-project-socialdistribution/api/tests.py test_get
 - [ ] As a server admin, I want to share or not share posts with users
  on other servers.
    - Test Location:
@@ -44,9 +46,10 @@
   - Test Location:
 - [X] As an author, I want to post posts to my "stream"
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py  test_posts_allowed
 - [X] As an author, I want to delete my own posts.
   - Test Location:
+    -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
 - [ ] As an author, I want to befriend local authors
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
@@ -58,16 +61,16 @@
    - Test Location:
 - [ ] As an author, I want un-befriend local and remote authors
   - Test Location:
-- [ ] As an author, I want to be able to use my web-browser to manage
+- [X] As an author, I want to be able to use my web-browser to manage
  my profile
    - Test Location:
-- [ ] As an author, I want to be able to use my web-browser to manage/author
+- [X] As an author, I want to be able to use my web-browser to manage/author
  my posts
    - Test Location:
-- [ ] As a server admin, I want to be able add, modify, and remove
+- [X] As a server admin, I want to be able add, modify, and remove
  authors.
    - Test Location:
-- [ ] As a server admin, I want to be able allow users to sign up but
+- [X] As a server admin, I want to be able allow users to sign up but
  require my OK to finally be on my server
    - Test Location:
 - [ ] As a server admin, I don't want to do heavy setup to get the
