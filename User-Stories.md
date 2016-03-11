@@ -1,5 +1,3 @@
-** User Stories
-
 - [X] As an author I want to make posts.
   - Test Location: 
     - CMPUT404-project-socialdistribution/api/tests.py test_get (backend)
@@ -11,21 +9,21 @@
   - Test Location:
 - [ ] As an author, posts I create be private to me
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py  test_view_access (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py  test_view_access
 - [ ] As an author, posts I create be private to another author
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, posts I create be private to my friends
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, posts I create be private to friends of friends
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, posts I create be private to only friends on my host
   - Test Location:
 - [X] As an author, posts I create can be public
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py 
     - [[https://youtu.be/4zgsHDWk6vE]] (frontend)
 - [X] As an author, posts I make can be in simple plain text
   - Test Location:
