@@ -1,10 +1,10 @@
 - [X] As an author I want to make posts.
   - Test Location: 
-    - CMPUT404-project-socialdistribution/api/tests.py test_get (backend)
-    - [[https://youtu.be/4zgsHDWk6vE]] (frontend)
+    - CMPUT404-project-socialdistribution/api/tests.py test_get 
+    - [[https://youtu.be/4zgsHDWk6vE]] 
 - [X] As an author, posts I create can link to images.
   - Test Location:
-    - CMPUT404-project-socialdistribution/api/tests.py test_get (backend)
+    - CMPUT404-project-socialdistribution/api/tests.py test_get
 - [ ] As a server admin, images can be hosted on my server.
   - Test Location:
 - [ ] As an author, posts I create be private to me
@@ -24,13 +24,13 @@
 - [X] As an author, posts I create can be public
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py 
-    - [[https://youtu.be/4zgsHDWk6vE]] (frontend)
+    - [[https://youtu.be/4zgsHDWk6vE]] 
 - [X] As an author, posts I make can be in simple plain text
   - Test Location:
-    - [[https://youtu.be/4zgsHDWk6vE]] (frontend)
+    - [[https://youtu.be/4zgsHDWk6vE]] 
 - [X] As an author, posts I make can be in markdown (commonMark is good)
   - Test Location:
-    - https://youtu.be/xfPWn5h3gHU
+    - [[https://youtu.be/xfPWn5h3gHU]]
 - [ ] As an author, I want a consistent identity per server
   - Test Location:
 - [x] As a server admin, I want to host multiple authors on my server
@@ -52,7 +52,7 @@
     -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
 - [ ] As an author, I want to befriend local authors
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, I want to befriend remote authors
   - Test Location:
 - [ ] As an author, I want to feel safe about sharing images and
