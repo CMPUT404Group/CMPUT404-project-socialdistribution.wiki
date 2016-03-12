@@ -1,5 +1,18 @@
 # Welcome to the CMPUT404 Project Wiki!
 
+NOTE : 
+http://cmput404-geneva.herokuapp.com/
+For trying it out use:
+To log in as admin:
+Username: admin
+Password: admin
+
+To log in as a regular user:
+Username: geneva
+Password: geneva
+
+Feel free to register as a new user too. Note that for that account to be activated, the admin must activate it first.
+
 ###  [Database Schema](https://github.com/CMPUT404Group/CMPUT404-project-socialdistribution/wiki/database-schema-(draft))
 A general look at the database models used for this website
 ### [Setup Instructions](https://github.com/CMPUT404Group/CMPUT404-project-socialdistribution/wiki/Setup-Instructions)
