@@ -77,15 +77,76 @@ GET /api/posts/
 }  
 `````  
 
-The following url can be used to access (OPTIONS) information about friends
+The following url can be used to (OPTIONS) information about friends
 * http://service/friends/<authorid>  
 example:     &nbsp; &nbsp; (ask if anyone in the list is a friend)   
 GET /api/friends/88cfc05e-4ac1-419f-8e96-7896138f6151/ &nbsp; (ask if anyone in the list is a friend)   
 response:  
-`````     
+`````   
 {
     "query": "friends",  
       #response of friend author ids  
      "authors": [ ]  
 }  
+````` 
+The following urls can be used to access information about comments   
+* http://service/api/posts/{post_id}/comments access to the comments in a specific post   
+* http://service/api/posts/{post_id}/comments?page=4    
+example:  GET /api/posts/b70393be-9858-42a5-a1cb-fae70eddccc4/comments/  
 
+`````
+
+`````  
+ 
+To make a friend request, make a POST to /api/friendrequest/ and then the author has to accept the offer  
+example:    
+POST /api/friendrequest/    
+`````   
+{    
+   # this author with this id requests friendship of the other
+    "query":"friendrequest",  
+    "author": {    
+        "id": "88cfc05e-4ac1-419f-8e96-7896138f6151",    
+        "github_name": "falon3",    
+        "picture": "/media/profile_images/index_HBOCo5R.jpeg",    
+        "host": "http://127.0.0.1:8080/"  
+    },  
+    # the other of this id that the author was following and requesting friendship from  
+    "following": {  
+        "id": "dd2ba986-6fe1-4b62-b565-103b06f6393d",  
+        "github_name": "",  
+        "picture": "/media/profile_images/Curling_at_Eglinton_castle_Ayrshire_Scotland_c2qaLpd.jpg",  
+        "host": "http://127.0.0.1:8080/"  
+    }  
+}  
+````` 
+* To accept request can post to this url:  POST /api/befriend/  
+example of how this author accepts offer: 
+`````      
+{
+    "query":"friendrequest",
+    "author": {
+        "id": "dd2ba986-6fe1-4b62-b565-103b06f6393d",
+        "github_name": "",
+        "picture": "/media/profile_images/Curling_at_Eglinton_castle_Ayrshire_Scotland_c2qaLpd.jpg",
+        "host": "http://127.0.0.1:8080/"
+    },
+    "friend": {
+        "id": "88cfc05e-4ac1-419f-8e96-7896138f6151",
+        "github_name": "falon3",
+        "picture": "/media/profile_images/index_HBOCo5R.jpeg",
+        "host": "http://127.0.0.1:8080/"
+    }
+}
+````` 
+Now we can see they are friends with this sample GET request to /api/friends/<author_id>/ to see a list of all of the author with that id's friends:  
+   
+GET /api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/
+````` 
+{
+    "query": "friends",
+    "authors": [
+        "88cfc05e-4ac1-419f-8e96-7896138f6151"
+    ]
+}
+````` 
