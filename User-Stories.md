@@ -51,8 +51,8 @@
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
     - https://www.youtube.com/watch?v=b2vh-Q5nm9A&feature=youtu.be
-- [ ] As an author, I want to befriend local authors
-  - Test Location:
+- [x] As an author, I want to befriend local authors
+  - Test Location:https://youtu.be/zn3B0oE8r8E
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, I want to befriend remote authors
   - Test Location:
@@ -86,12 +86,12 @@
 - [X] As an author, I want to comment on posts that I can access
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
-- [ ] As an author, my server will know about my friends
-  - Test Location:
+- [x] As an author, my server will know about my friends
+  - Test Location:https://youtu.be/zn3B0oE8r8E
     - CMPUT404-project-socialdistribution/api/tests.py test_view_access
-- [ ] As an author, When I befriend someone it follows them, only when
+- [x] As an author, When I befriend someone it follows them, only when
  the other authors befriends me do I count as a real friend.
-   - Test Location:
+   - Test Location:https://youtu.be/zn3B0oE8r8E
 - [ ] As an author, I want to know if I have friend requests.
   - Test Location:
 - [X] As an author I should be able to browse the public posts of everyone
