@@ -78,7 +78,7 @@
 - [ ] As a server admin, I don't want to do heavy setup to get the
  posts of my author's friends.
    - Test Location:
-- [ ] As a server admin, I want a restful interface for most operations
+- [X] As a server admin, I want a restful interface for most operations
   - Test Location:
 - [X] As an author, other authors cannot modify my data
   - Test Location:
