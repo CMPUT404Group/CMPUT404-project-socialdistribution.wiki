@@ -71,10 +71,10 @@
      -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
 - [X] As a server admin, I want to be able add, modify, and remove
  authors.
-   - Test Location:
+   - Test Location: https://youtu.be/_OGdnZxHFjM
 - [X] As a server admin, I want to be able allow users to sign up but
  require my OK to finally be on my server
-   - Test Location:
+   - Test Location: https://youtu.be/ZtmitYIib94
 - [ ] As a server admin, I don't want to do heavy setup to get the
  posts of my author's friends.
    - Test Location:
