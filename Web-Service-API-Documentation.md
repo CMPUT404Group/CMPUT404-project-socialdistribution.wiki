@@ -97,7 +97,8 @@ The following urls can be used to access information about comments
 * http://service/api/posts/{post_id}/comments   (access to the comments in a specific post by its post id)   
 * http://service/api/posts/{post_id}/comments?page=4 
    
-example:  GET /api/posts/b70393be-9858-42a5-a1cb-fae70eddccc4/comments/    
+example:   
+GET /api/posts/b70393be-9858-42a5-a1cb-fae70eddccc4/comments/    
 response:  
 `````
 {
@@ -125,7 +126,7 @@ response:
 }
 
 `````  
-Find out if an author is friends with any of the authors in the list (by their id's) by posting to http://service/api/friends/<authorid>  
+Find out if an author is friends with any of the authors in the list (by their id's) by posting to http://service/api/friends/ {author_id}  
 example request:    
 GET /api/author/88cfc05e-4ac1-419f-8e96-7896138f6151/    
 `````  
@@ -194,7 +195,7 @@ example of how this author accepts offer in the POST:
     }
 }
 ````` 
-Now we can see they are friends with this sample GET request to /api/friends/<author_id>/ to see a list of all of that author's friends in a list:  
+Now we can see they are friends with this sample GET request to /api/friends/{author_id}/ to see a list of all of that author's friends in a list:  
    
 GET /api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/  
 
@@ -210,7 +211,7 @@ response:
 ````` 
 
 To get information about another author's profile can use the following url:
-* http://api/service/author/<author_id>   
+* http://api/service/author/{author_id}   
 example:   
 GET /api/author/dd2ba986-6fe1-4b62-b565-103b06f6393d/  
 response:  
