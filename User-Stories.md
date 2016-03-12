@@ -62,7 +62,7 @@
    - Test Location:
 - [ ] As an author, I want un-befriend local and remote authors
   - Test Location:
-- [X] As an author, I want to be able to use my web-browser to manage
+- [ ] As an author, I want to be able to use my web-browser to manage
  my profile
    - Test Location:
 - [X] As an author, I want to be able to use my web-browser to manage/author
@@ -81,12 +81,13 @@
   - Test Location:
 - [X] As an author, other authors cannot modify my data
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py 
 - [X] As an author, I want to comment on posts that I can access
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, my server will know about my friends
   - Test Location:
+    - CMPUT404-project-socialdistribution/api/tests.py test_view_access
 - [ ] As an author, When I befriend someone it follows them, only when
  the other authors befriends me do I count as a real friend.
    - Test Location:
