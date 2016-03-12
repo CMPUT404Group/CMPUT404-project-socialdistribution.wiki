@@ -5,25 +5,26 @@
 - [X] As an author, posts I create can link to images.
   - Test Location:
     - CMPUT404-project-socialdistribution/api/tests.py test_get
+    - [[https://www.youtube.com/watch?v=b2vh-Q5nm9A&feature=youtu.be]]
 - [ ] As a server admin, images can be hosted on my server.
   - Test Location:
-- [ ] As an author, posts I create be private to me
+- [X] As an author, posts I create be private to me
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py  test_view_access
 - [ ] As an author, posts I create be private to another author
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
-- [ ] As an author, posts I create be private to my friends
+- [X] As an author, posts I create be private to my friends
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
-- [ ] As an author, posts I create be private to friends of friends
+- [X] As an author, posts I create be private to friends of friends
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, posts I create be private to only friends on my host
   - Test Location:
 - [X] As an author, posts I create can be public
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py 
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
     - [[https://youtu.be/4zgsHDWk6vE]] 
 - [X] As an author, posts I make can be in simple plain text
   - Test Location:
@@ -50,6 +51,7 @@
 - [X] As an author, I want to delete my own posts.
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
+    - https://www.youtube.com/watch?v=b2vh-Q5nm9A&feature=youtu.be
 - [ ] As an author, I want to befriend local authors
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
