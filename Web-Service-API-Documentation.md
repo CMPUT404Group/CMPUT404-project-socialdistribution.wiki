@@ -1,9 +1,13 @@
-* For API Documentation of what is currently in the database please see [this link](http://cmput404-geneva.herokuapp.com/api/)  
+* For API Documentation of what is currently in the database please see [this link](http://cmput404-geneva.herokuapp.com/api/)    
 
 **in general:**  
  
 The following are ways URIs that can be used for post retrieval  
 * http://service/api/posts (all posts marked as public on the server with details and comments)  
+or  
+* http://service/api/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)  
+or  
+* http://service/api/author/posts (posts that are visible to the currently authenticated user)  
 or  
 * http://service/api/posts/{POST_ID} (access to a single post with id = {POST_ID} )  
 or  
@@ -84,7 +88,4 @@ response:
       #response of friend author ids  
      "authors": [ ]  
 }  
-
-
-
 
