@@ -209,6 +209,26 @@ response:
     ]
 }
 ````` 
+* Another way to check is if we do generally: GET : http://service/api/friends/{author_id1}/{author_id2}  
+Which returns the 2 author's ids & a boolean specifying if the 2 authors are friends or not.   
+ 
+For this specific example:   
+GET /api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/88cfc05e-4ac1-419f-8e96-7896138f6151  
+response:  
+````` 
+
+{
+    "query": "friends",
+    "friends": true,
+    "authors": [
+        "dd2ba986-6fe1-4b62-b565-103b06f6393d",
+        "88cfc05e-4ac1-419f-8e96-7896138f6151"
+    ]
+}
+
+````` 
+
+
 
 To get information about another author's profile can use the following url:
 * http://api/service/author/{author_id}   
