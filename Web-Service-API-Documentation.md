@@ -176,7 +176,7 @@ POST /api/friendrequest/
     }  
 }  
 ````` 
-* To accept request can post to this url:  POST /api/befriend/  
+* To accept request can ALSO post to this url:  POST /api/friendrequest/  
 example of how this author accepts offer in the POST: 
 `````      
 {
