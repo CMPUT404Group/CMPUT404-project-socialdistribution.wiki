@@ -11,8 +11,9 @@
 - [X] As an author, posts I create be private to me
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py  test_view_access
-- [ ] As an author, posts I create be private to another author
+- [X] As an author, posts I create be private to another author
   - Test Location:
+    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [X] As an author, posts I create be private to my friends
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
