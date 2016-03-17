@@ -6,7 +6,7 @@
   - Test Location:
     - CMPUT404-project-socialdistribution/api/tests.py test_get
     - [[https://www.youtube.com/watch?v=b2vh-Q5nm9A&feature=youtu.be]]
-- [ ] As a server admin, images can be hosted on my server.
+- [X] As a server admin, images can be hosted on my server.
   - Test Location:
 - [X] As an author, posts I create be private to me
   - Test Location:
@@ -56,7 +56,7 @@
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [ ] As an author, I want to befriend remote authors
   - Test Location:
-- [ ] As an author, I want to feel safe about sharing images and
+- [X] As an author, I want to feel safe about sharing images and
  posts with my friends -- images should not publicly accessible
  without authentication.
    - Test Location:
@@ -92,12 +92,12 @@
 - [x] As an author, When I befriend someone it follows them, only when
  the other authors befriends me do I count as a real friend.
    - Test Location:https://youtu.be/zn3B0oE8r8E
-- [ ] As an author, I want to know if I have friend requests.
+- [X] As an author, I want to know if I have friend requests.
   - Test Location:
 - [X] As an author I should be able to browse the public posts of everyone
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access (backend)
-- [ ] As an author I should be able to browse the posts of others depending on my status
+- [X] As an author I should be able to browse the posts of others depending on my status
   - Test Location:
 - [ ] As a server admin, I want to be able to add nodes to share with
   - Test Location:
