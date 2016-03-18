@@ -92,6 +92,48 @@ response:
     "previous": null
 }  
 `````  
+To create a new post use:  
+* POST : http://service/api/posts/  
+and this post will be assigned a new id  
+example post POST:  
+`````  
+{
+    "title": "new post",
+    "content": "new post content",
+    "visibility": "PUBLIC"
+    "contentType": "text/plain"
+}  
+`````  
+Notice that author field does not need to be specified because the post author will be the current logged-in author.
+the "published" field is assigned by the date and time the POST is made, "comments", "image_url" and "other_author" fields are empty by default for a new post (unless an image url is given).  
+  
+response:  
+`````  
+{
+    "id": "bc831841-546f-4cc6-8b8e-95467a65f570",
+    "title": "new post",
+    "content": "new post content",
+    "published": "2016-03-18T17:41:33.923Z",
+    "author": {
+        "id": "84311dd4-8a39-4bab-a2d0-204fdc625c9c",
+        "github_name": "",
+        "picture": null,
+        "host": "http://127.0.0.1:8080/"
+    },
+    "visibility": "PUBLIC",
+    "contentType": "text/plain",
+    "comments": [],
+    "image_url": "",
+    "other_author": ""
+}
+`````  
+
+To Update or Delete a post use:  
+* PUT : http://service/api/posts/{post_id}  
+Updates the post specified at post_pk
+
+* DELETE : http://service/api/posts/{post_id}  
+Deletes the post specified by the post_id
 
 The following urls can be used to access information about comments   
 * http://service/api/posts/{post_id}/comments   (access to the comments in a specific post by its post id)   
