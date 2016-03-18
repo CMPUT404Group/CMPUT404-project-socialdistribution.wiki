@@ -23,7 +23,7 @@ or
 GET http://service/author/posts?page=4  
 
 basic example request:    
-GET /api/posts/    
+GET http://service/api/posts/    
 
 response:   
 `````  
@@ -94,26 +94,15 @@ response:
 `````  
 To create a new post use:  
 * POST : http://service/api/posts/  
-and this post will be assigned a new id  
-example post POST:  
+This post will be assigned a new id, the post author will be the current logged-in author, the "published" field is assigned by the date and time the POST is made, "comments", "image_url" and "other_author" fields are empty by default for a new post (unless an image url is given).  
+example of a new post POST:  
 `````  
+
 {
+    "id": "b3c5ec55-c0e6-4ed4-b604-be31fd4bb686",
     "title": "new post",
     "content": "new post content",
-    "visibility": "PUBLIC"
-    "contentType": "text/plain"
-}  
-`````  
-Notice that author field does not need to be specified because the post author will be the current logged-in author.
-the "published" field is assigned by the date and time the POST is made, "comments", "image_url" and "other_author" fields are empty by default for a new post (unless an image url is given).  
-  
-response:  
-`````  
-{
-    "id": "bc831841-546f-4cc6-8b8e-95467a65f570",
-    "title": "new post",
-    "content": "new post content",
-    "published": "2016-03-18T17:41:33.923Z",
+    "published": "2016-03-18T18:02:10.083Z",
     "author": {
         "id": "84311dd4-8a39-4bab-a2d0-204fdc625c9c",
         "github_name": "",
@@ -121,11 +110,11 @@ response:
         "host": "http://127.0.0.1:8080/"
     },
     "visibility": "PUBLIC",
-    "contentType": "text/plain",
+    "contentType": "text/x-markdown",
     "comments": [],
     "image_url": "",
     "other_author": ""
-}
+} 
 `````  
 
 To Update or Delete a post use:  
@@ -135,12 +124,14 @@ Updates the post specified at post_pk
 * DELETE : http://service/api/posts/{post_id}  
 Deletes the post specified by the post_id
 
-The following urls can be used to access information about comments   
-* http://service/api/posts/{post_id}/comments   (access to the comments in a specific post by its post id)   
-* http://service/api/posts/{post_id}/comments?page=4 
+The following urls can be used to access information about comments:    
+* http://service/api/posts/{post_id}/comments    
+access to the comments in a specific post by its post id)   
+  
+* http://service/api/posts/{post_id}/comments?page=4  
    
 example:   
-GET /api/posts/b70393be-9858-42a5-a1cb-fae70eddccc4/comments/    
+GET : http://service/api/posts/b70393be-9858-42a5-a1cb-fae70eddccc4/comments/    
 response:  
 `````
 {
@@ -168,9 +159,37 @@ response:
 }
 
 `````  
+
+To add a new comment to a post use:
+* POST : http://service/api/posts/{post_id}/comments/ 
+   
+example request:  
+POST : http://service/api/posts/bc831841-546f-4cc6-8b8e-95467a65f570/comments/  
+````` 
+{
+    "id": "ff6f4df0-a21d-4177-9a88-15bfc24ab022",
+    "author": {
+        "id": "84311dd4-8a39-4bab-a2d0-204fdc625c9c",
+        "github_name": "",
+        "picture": null,
+        "host": "http://127.0.0.1:8080/"
+    },
+    "comment": "this is a comment",
+    "contentType": "text/plain",
+    "published": "2016-03-18T17:59:08.269Z"
+}
+````` 
+To update or delete a comment use:  
+* PUT : http://service/api/posts/{post_pk}/comments/{comment_id}  
+Updates the comment specified at comment_id  
+  
+* DELETE : http://service/api/posts/{post_pk}/comments/{comment_id}  
+Deletes the comment specified by the comment_id  
+   
 Find out if an author is friends with any of the authors in the list (by their id's) by posting to http://service/api/friends/ {author_id}  
+  
 example request:    
-GET /api/author/88cfc05e-4ac1-419f-8e96-7896138f6151/    
+GET : http://service/api/author/88cfc05e-4ac1-419f-8e96-7896138f6151/    
 `````  
 {
 	"query":"friends",
@@ -198,7 +217,7 @@ response to example:
 When one author follows another the other author is notified and it is considered a friend request.  
 So to make a friend request, make a POST to /api/friendrequest/ and then the author has to accept the offer by following them back.    
 example:    
-POST /api/friendrequest/    
+POST : http://service/api/friendrequest/    
 `````   
 {    
    # this author with this id requests friendship of the other
@@ -218,7 +237,7 @@ POST /api/friendrequest/
     }  
 }  
 ````` 
-* To accept request can ALSO post to this url:  POST /api/friendrequest/  
+* To accept request can ALSO post to this url:  POST http://service/api/friendrequest/  
 example of how this author accepts offer in the POST: 
 `````      
 {
@@ -239,7 +258,7 @@ example of how this author accepts offer in the POST:
 ````` 
 Now we can see they are friends with this sample GET request to /api/friends/{author_id}/ to see a list of all of that author's friends in a list:  
    
-GET /api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/  
+GET : http://service/api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/  
 
 response:   
 ````` 
@@ -255,7 +274,7 @@ response:
 Which returns the 2 author's ids & a boolean specifying if the 2 authors are friends or not.   
  
 For this specific example:   
-GET /api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/88cfc05e-4ac1-419f-8e96-7896138f6151  
+GET : http://service/api/friends/dd2ba986-6fe1-4b62-b565-103b06f6393d/88cfc05e-4ac1-419f-8e96-7896138f6151  
 response:  
 ````` 
 
@@ -275,7 +294,7 @@ response:
 To get information about another author's profile can use the following url:
 * http://api/service/author/{author_id}   
 example:   
-GET /api/author/dd2ba986-6fe1-4b62-b565-103b06f6393d/  
+GET : http://service/api/author/dd2ba986-6fe1-4b62-b565-103b06f6393d/  
 response:  
 ````` 
 {
