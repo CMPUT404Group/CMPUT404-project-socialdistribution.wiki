@@ -8,6 +8,7 @@
     - [[https://www.youtube.com/watch?v=b2vh-Q5nm9A&feature=youtu.be]]
 - [X] As a server admin, images can be hosted on my server.
   - Test Location:
+    - https://www.youtube.com/watch?v=4zgsHDWk6vE&feature=youtu.be
 - [X] As an author, posts I create be private to me
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py  test_view_access
