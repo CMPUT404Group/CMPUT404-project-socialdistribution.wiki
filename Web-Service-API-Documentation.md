@@ -161,9 +161,12 @@ response:
 `````  
 
 To add a new comment to a post use:
-* POST : http://service/api/posts/{post_id}/comments/ 
-   
-example request:  
+* POST : http://service/api/posts/{post_id}/comments/    
+required fields in the POST are the comment and contentType, such as:   
+    "comment": "this is a comment",   
+    "contentType": "text/plain"  
+     
+example response:  
 POST : http://service/api/posts/bc831841-546f-4cc6-8b8e-95467a65f570/comments/  
 ````` 
 {
