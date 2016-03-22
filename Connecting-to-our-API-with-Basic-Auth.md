@@ -3,7 +3,7 @@ Basic Authentication
 
 Our team will give each group a **HostID** and **HostPassword**.
 
-To connect to our API which is hosted at :https://falonheroku.herokuapp.com
+To connect to our API which is hosted at :http://cmput404-team-4b.herokuapp.com/
 
 In your HTTP Request, include the following header:
 `````Authorization: Basic [base64 encoding]`````
