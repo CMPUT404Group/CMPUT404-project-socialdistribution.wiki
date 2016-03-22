@@ -1,7 +1,7 @@
 # Welcome to the CMPUT404 Project Wiki!
 
 NOTE : 
-https://falonheroku.herokuapp.com
+https:http://cmput404-team-4b.herokuapp.com/
 For trying it out use:  
 To log in as admin:  
 Username: admin  
