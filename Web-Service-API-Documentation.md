@@ -162,9 +162,19 @@ response:
 
 To add a new comment to a post use:
 * POST : http://service/api/posts/{post_id}/comments/    
-required fields in the POST are the comment and contentType, such as:   
-    "comment": "this is a comment",   
-    "contentType": "text/plain"  
+required fields in the POST body are the author making the comment, the comment and contentType, such as:   
+    {
+	"author":{
+	        # ID of the Author (UUID)
+		"id": "4fd7e786-7307-47e0-80d4-2c7a5cd14cb4",
+                "github": "geneva",
+                "picture": null,
+                "host": "http://cmput404-team-4b.herokuapp.com/",
+                "displayname": "geneva"
+	},
+	"comment":"Sick Olde English",
+	"contentType":"text/x-markdown",
+}
      
 example response:  
 POST : http://service/api/posts/bc831841-546f-4cc6-8b8e-95467a65f570/comments/  
