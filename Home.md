@@ -12,7 +12,8 @@ Username: falon
 Password: falon  
   
 Feel free to register as a new user too. Note that for that account to be activated, the admin must activate it first.  
-
+### [AJAX Use](https://github.com/CMPUT404Group/CMPUT404-project-socialdistribution/wiki/AJAX-Use)
+A quick summary of where we used AJAX as well as a link to the javascript page
 ###  [Database Schema](https://github.com/CMPUT404Group/CMPUT404-project-socialdistribution/wiki/database-schema-(draft))
 A general look at the database models used for this website
 ### [Setup Instructions](https://github.com/CMPUT404Group/CMPUT404-project-socialdistribution/wiki/Setup-Instructions)
