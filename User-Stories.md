@@ -26,7 +26,7 @@
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
 - [X] As an author, posts I create can be public
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
+    -  CMPUT404-project-socialdistribution/api/tests.py test_get_public_post 
     - [[https://youtu.be/4zgsHDWk6vE]] 
 - [X] As an author, posts I make can be in simple plain text
   - Test Location:
@@ -34,7 +34,7 @@
 - [X] As an author, posts I make can be in markdown (commonMark is good)
   - Test Location:
     - [[https://youtu.be/xfPWn5h3gHU]]
-- [ ] As an author, I want a consistent identity per server
+- [X] As an author, I want a consistent identity per server
   - Test Location:
 - [x] As a server admin, I want to host multiple authors on my server
   - Test Location:
@@ -45,11 +45,11 @@
 - [ ] As a server admin, I want to share or not share images with users
  on other servers.
    - Test Location:
-- [ ] As an author, I want to pull in my github activity to my "stream"
+- [X] As an author, I want to pull in my github activity to my "stream"
   - Test Location:
 - [X] As an author, I want to post posts to my "stream"
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py  test_posts_allowed
+    -  CMPUT404-project-socialdistribution/api/tests.py  test_put_success
 - [X] As an author, I want to delete my own posts.
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_delete_success
@@ -57,7 +57,7 @@
 - [x] As an author, I want to befriend local authors
   - Test Location:https://youtu.be/zn3B0oE8r8E
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
-- [ ] As an author, I want to befriend remote authors
+- [X] As an author, I want to befriend remote authors
   - Test Location:
 - [X] As an author, I want to feel safe about sharing images and
  posts with my friends -- images should not publicly accessible
@@ -65,7 +65,7 @@
    - Test Location:
 - [ ] As an author, I want un-befriend local and remote authors
   - Test Location:
-- [ ] As an author, I want to be able to use my web-browser to manage
+- [X] As an author, I want to be able to use my web-browser to manage
  my profile
    - Test Location:
 - [X] As an author, I want to be able to use my web-browser to manage/author
@@ -88,7 +88,7 @@
     -  CMPUT404-project-socialdistribution/api/tests.py test_put_not_author
 - [X] As an author, I want to comment on posts that I can access
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
+    -  CMPUT404-project-socialdistribution/api/tests.py test_post_comment_success
 - [x] As an author, my server will know about my friends
   - Test Location:https://youtu.be/zn3B0oE8r8E
     - CMPUT404-project-socialdistribution/api/tests.py test_view_access
@@ -110,7 +110,7 @@
 - [ ] As a server admin, I can limit nodes connecting to me via
  authentication.
    - Test Location:
-- [ ] As a server admin, node to node connections can be authenticated
+- [X] As a server admin, node to node connections can be authenticated
  with HTTP Basic Auth
    - Test Location:
 - [ ] As a server admin, I can disable the node to node interfaces for
