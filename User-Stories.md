@@ -1,6 +1,6 @@
 - [X] As an author I want to make posts.
   - Test Location: 
-    - CMPUT404-project-socialdistribution/api/tests.py test_get 
+    - CMPUT404-project-socialdistribution/api/tests.py test_success_post
     - [[https://youtu.be/4zgsHDWk6vE]] 
 - [X] As an author, posts I create can link to images.
   - Test Location:
@@ -52,7 +52,7 @@
     -  CMPUT404-project-socialdistribution/api/tests.py  test_posts_allowed
 - [X] As an author, I want to delete my own posts.
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
+    -  CMPUT404-project-socialdistribution/api/tests.py test_delete_success
     - https://www.youtube.com/watch?v=b2vh-Q5nm9A&feature=youtu.be
 - [x] As an author, I want to befriend local authors
   - Test Location:https://youtu.be/zn3B0oE8r8E
@@ -85,7 +85,7 @@
   - Test Location:
 - [X] As an author, other authors cannot modify my data
   - Test Location:
-    -  CMPUT404-project-socialdistribution/api/tests.py 
+    -  CMPUT404-project-socialdistribution/api/tests.py test_put_not_author
 - [X] As an author, I want to comment on posts that I can access
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py test_view_access 
