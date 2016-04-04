@@ -71,7 +71,6 @@
 - [X] As an author, I want to be able to use my web-browser to manage/author
  my posts
    - Test Location:  
-     -  CMPUT404-project-socialdistribution/api/tests.py test_posts_allowed
 - [X] As a server admin, I want to be able add, modify, and remove
  authors.
    - Test Location: https://youtu.be/_OGdnZxHFjM
