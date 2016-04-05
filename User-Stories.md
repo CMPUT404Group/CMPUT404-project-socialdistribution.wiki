@@ -46,7 +46,7 @@
  on other servers.
    - Test Location:
 - [X] As an author, I want to pull in my github activity to my "stream"
-  - Test Location:
+  - Test Location: https://youtu.be/O8oAgiSMcfw
 - [X] As an author, I want to post posts to my "stream"
   - Test Location:
     -  CMPUT404-project-socialdistribution/api/tests.py  test_put_success
@@ -67,7 +67,7 @@
   - Test Location:
 - [X] As an author, I want to be able to use my web-browser to manage
  my profile
-   - Test Location:
+   - Test Location: https://youtu.be/Kgd7T17z2gs
 - [X] As an author, I want to be able to use my web-browser to manage/author
  my posts
    - Test Location:  
@@ -79,7 +79,7 @@
    - Test Location: https://youtu.be/ZtmitYIib94
 - [X] As a server admin, I don't want to do heavy setup to get the
  posts of my author's friends.
-   - Test Location:
+   - Test Location: https://youtu.be/TC56NaBBC6Y
 - [X] As a server admin, I want a restful interface for most operations
   - Test Location:
 - [X] As an author, other authors cannot modify my data
